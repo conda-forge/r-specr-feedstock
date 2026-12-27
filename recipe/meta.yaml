@@ -3,7 +3,7 @@
 
 package:
   name: r-specr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 22771eb11ca20065e8dcf36cd5924e9138ea8eb78adb8b52f71b8daf604ae70c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
